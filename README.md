@@ -9,6 +9,8 @@
 
 처음이라면 **MV Labeling**부터 써 보세요. 둘 다 설치해도 서로 영향이 없습니다.
 
+📖 **자세한 사용 설명서(PDF, 그림 포함)**: [MV_Labeling_manual.pdf](manual/MV_Labeling_manual.pdf) — 아래는 빠른 안내입니다.
+
 ---
 
 ## 1. 설치
