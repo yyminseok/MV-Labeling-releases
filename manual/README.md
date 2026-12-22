@@ -20,3 +20,4 @@
 9. [단축키 전체 표와 자주 묻는 문제](MV_Labeling.md#9-단축키-전체-표와-자주-묻는-문제)
 10. [SAM 자동 라벨링 (AI판)](MV_Auto_Labeling.md#10-sam-자동-라벨링-ai판) — AI판만
 
+PDF(수동판): [MV_Labeling_매뉴얼.pdf](MV_Labeling_매뉴얼.pdf)
